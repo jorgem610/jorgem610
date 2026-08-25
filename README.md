@@ -15,10 +15,7 @@ Desarrollador Full Stack con foco en **Angular** en el frontend y **Node.js / Ty
 ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-## 📊 Estadísticas
-
-![Jorge's GitHub stats](https://github-readme-stats.vercel.app/api?username=jorgem610&show_icons=true&theme=tokyonight)
 
 ## 📫 Contacto
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/tu-usuario)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/jorge-macias-vera-879187236)
