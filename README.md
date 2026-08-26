@@ -19,4 +19,4 @@ Desarrollador Full Stack con foco en **Angular** en el frontend y **Node.js** en
 ## 📫 Contacto
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/jorge-macias-vera-879187236)
-[![Portfolio](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://jorgem610.github.io)
+[![Portfolio](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=Portfolio&logoColor=white)](https://jorgem610.github.io)
