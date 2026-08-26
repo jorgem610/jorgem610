@@ -1,6 +1,6 @@
 # ¡Hola! Soy Jorge 👋
 
-Desarrollador Full Stack con foco en **Angular** en el frontend y **Node.js / TypeScript**.
+Desarrollador Full Stack con foco en **Angular** en el frontend y **Node.js** en el backend.
 
 - 🔭 Actualmente ampliando conocimientos en ciberseguridad y buscando nuevas oportunidades
 - 🌱 Practicando en PortSwigger Web Security Academy
